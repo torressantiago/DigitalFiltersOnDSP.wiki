@@ -7,7 +7,16 @@
 
 # Análisis en MATLAB
 ## Análisis de la respuesta en frecuencia de la grabación de la señal
-Se grabó la señal en un solo canal, con una frecuencia de muestreo de 8 kHz, debido a limitaciones del DSP y 16 bits de resolución. Se grabó durante cinco segundos una persona enunciando la letra *a* y luego la misma persona enunciando las cinco vocales en español. Esta señal se exportó 
+Se grabó la señal en un solo canal, con una frecuencia de muestreo de 8 kHz, debido a limitaciones del DSP y 16 bits de resolución. Se grabó durante cinco segundos una persona enunciando la letra *a* y luego la misma persona enunciando las cinco vocales en español. Esta señal se exportó y se observó el comportamiento a continuación.
+
+![Audio time](https://i.imgur.com/s2iUNTV.png)
+
+![FFT filter1](https://i.imgur.com/nsU2eLa.png)
+
+![Audio frequency](https://i.imgur.com/WREttUS.png)
+
+![FFT filter2](https://i.imgur.com/rL2XQbX.png)
+
 
 ## Diseño de filtros
 ### Filtro FIR
