@@ -17,6 +17,8 @@ Se grabó la señal en un solo canal, con una frecuencia de muestreo de 8 kHz, d
 
 ![FFT filter2](https://i.imgur.com/rL2XQbX.png)
 
+Siendo esta la grabación de las cinco vocales y habiendo previamente identificado las formantes correspondientes a la letra *a*, se simularon los filtros.
+
 
 ## Diseño de filtros
 ### Filtro FIR
