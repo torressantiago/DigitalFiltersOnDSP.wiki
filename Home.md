@@ -49,7 +49,7 @@ Las respuestas ilustran directamente lo predicho por el bode. En la banda de rec
 
 Es con este resultado que se evidencia la ventaja de implementar un filtro IIR. A pesar de que el orden es menor, la implementación representa resultados donde la banda de rechazo está más atenuada tanto en frecuencias bajas como frecuencias altas y con una caída de pendiente mayor que en el caso del filtro FIR.
 
-Se midieron las frecuencias de corte y se encontró que para ambos casos eran lo mismo que dicataba la teoría.
+Se midieron las frecuencias de corte y se encontró que para ambos casos eran lo mismo que dictaba la teoría.
 
 ### Evaluación empírica de los filtros
 Se usó un par de parlantes y el audio capturado para pasarlo por los filtros implementados en el DSP. Se comprobó la escucha de la letra *a*, para el caso de nuestro grupo, implementando tanto el filtro FIR como el filtro IIR. Por otro lado se usó la grabación de las cinco vocales para comprobar que los filtros efectivamente atenuaban el audio escuchado en las vocales diferentes de la *a*. Naturalmente, el filtro IIR resultó más apreciable que el FIR.
